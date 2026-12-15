@@ -70,6 +70,11 @@ export const SEO = {
     description:
       'What we collect through afraventures.in, why we use it, how long we keep it and how to have it corrected or deleted. Read the policy or write to us.',
   },
+  'data-deletion.html': {
+    title: 'User Data Deletion Instructions & Policy | Afra Ventures',
+    description:
+      'How to request deletion of your data from afraventures.in and Afra Social, including Instagram and Facebook records, with our contact email and timeline.',
+  },
   'terms.html': {
     title: 'Website Terms of Use and Conditions | Afra Ventures',
     description:

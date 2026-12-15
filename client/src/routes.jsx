@@ -20,6 +20,7 @@ import ChoosingGymSoftware from './pages/articles/ChoosingGymSoftware.jsx';
 import WhatsAppAppVsApi from './pages/articles/WhatsAppAppVsApi.jsx';
 import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
+import DataDeletion from './pages/DataDeletion.jsx';
 import Terms from './pages/Terms.jsx';
 import NotFound from './pages/NotFound.jsx';
 
@@ -50,6 +51,7 @@ const COMPONENTS = {
   'whatsapp-business-app-vs-api.html': WhatsAppAppVsApi,
   'contact.html': Contact,
   'privacy.html': Privacy,
+  'data-deletion.html': DataDeletion,
   'terms.html': Terms,
   '404.html': NotFound,
   'pilot.html': drafts['./pages/drafts/Pilot.jsx'],

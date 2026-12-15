@@ -30,6 +30,7 @@ export const PAGES = [
   { path: '/whatsapp-business-app-vs-api', file: 'whatsapp-business-app-vs-api.html', priority: 0.5 },
   { path: '/contact', file: 'contact.html', priority: 0.8 },
   { path: '/privacy', file: 'privacy.html', priority: 0.3 },
+  { path: '/data-deletion', file: 'data-deletion.html', priority: 0.3 },
   { path: '/terms', file: 'terms.html', priority: 0.3 },
   { path: '/404', file: '404.html', noindex: true },
   // Inauguration invitation: own full-screen design (bare = no site header/footer),

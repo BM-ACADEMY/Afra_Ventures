@@ -76,6 +76,7 @@ export default function Footer() {
           <span>CIN {SITE.cin}</span>
           <span>
             <Link to="/privacy">Privacy</Link> &nbsp;·&nbsp;{' '}
+            <Link to="/data-deletion">Data deletion</Link> &nbsp;·&nbsp;{' '}
             <Link to="/terms">Terms</Link>
           </span>
         </div>
