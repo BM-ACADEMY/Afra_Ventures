@@ -146,7 +146,7 @@ export default function Home() {
             <span className="idx">01</span>
             <div className="stack-sm" style={{ alignItems: 'flex-start' }}>
               <h3>GymDesk</h3>
-              <Chip stage="beta">Beta · in testing</Chip>
+              <Chip stage="live">Live</Chip>
             </div>
             <p className="small muted">
               Gym management software: members, attendance, plans and packages and payments, with
@@ -161,7 +161,7 @@ export default function Home() {
             <span className="idx">02</span>
             <div className="stack-sm" style={{ alignItems: 'flex-start' }}>
               <h3>Getnera</h3>
-              <Chip stage="dev">In development</Chip>
+              <Chip stage="live">Live</Chip>
             </div>
             <p className="small muted">
               WhatsApp automation for businesses losing enquiries to a slow reply. Answers every
