@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
 
 const NAV = [
-  ['/products', 'Products'],
-  ['/technology', 'How we build'],
-  ['/partners', 'Partners'],
-  ['/about', 'About'],
-  ['/insights', 'Insights'],
-  ['/careers', 'Careers'],
+  ['/products/', 'Products'],
+  ['/technology/', 'How we build'],
+  ['/partners/', 'Partners'],
+  ['/about/', 'About'],
+  ['/insights/', 'Insights'],
+  ['/careers/', 'Careers'],
 ];
 
 export default function Header() {
@@ -73,7 +73,7 @@ export default function Header() {
           <a href="/verify/">Verify</a>
         </nav>
         {/* Outside the nav: stays visible on phones, next to MENU. */}
-        <NavLink to="/contact" end className={() => 'btn btn-primary masthead-cta'}>
+        <NavLink to="/contact/" end className={() => 'btn btn-primary masthead-cta'}>
           Contact
           <svg className="cta-arrow" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true">
             <path d="M3 1.5 6.5 5 3 8.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />

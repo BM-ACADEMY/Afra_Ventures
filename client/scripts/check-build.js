@@ -9,6 +9,7 @@
 //    - exactly one <h1>
 //    - JSON-LD that parses (every <script type="application/ld+json">)
 //    - noindex on drafts and 404, and never on live pages
+//    - internal page links that use the trailing-slash address (no redirect hop)
 //
 // Page facts (drafts, noindex) come from the app's own page list, as loaded by
 // prerender.js through Vite — the same one the build used — rather than process.env,
@@ -94,6 +95,11 @@ export function checkBuild({ BUILD_PAGES, DRAFT_FILES, SITE }) {
         fail(`JSON-LD block ${i + 1} does not parse: ${e.message}`);
       }
     });
+
+    const linked = new Set([...html.matchAll(/<a\s[^>]*?href="(\/[^"?#]*)/g)].map(m => m[1]));
+    for (const href of linked) {
+      if (!href.endsWith('/') && !path.extname(href)) fail(`internal link ${href} needs a trailing slash`);
+    }
 
     const robots = tags(head, /<meta\s[^>]*name="robots"[^>]*>/g).map(
       t => attr(t, 'content') || '',

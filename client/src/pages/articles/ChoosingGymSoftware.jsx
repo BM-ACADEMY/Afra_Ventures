@@ -13,9 +13,9 @@ export default function ChoosingGymSoftware() {
       lede="Most gyms shopping for software compare feature lists. The list that matters is much shorter: does it keep renewals, enquiries and balances from slipping through the gaps a register leaves?"
       actions={
         <>
-          <Link className="btn btn-primary" to="/gymdesk">See GymDesk</Link>
+          <Link className="btn btn-primary" to="/gymdesk/">See GymDesk</Link>
           {" "}
-          <Link className="btn btn-ghost" to="/insights">More notes</Link>
+          <Link className="btn btn-ghost" to="/insights/">More notes</Link>
         </>
       }
     >
@@ -114,7 +114,7 @@ export default function ChoosingGymSoftware() {
         Some products send reminders by automating an ordinary WhatsApp number. It is cheaper
         and it gets numbers banned. Ask whether reminders go through the official WhatsApp
         Business Platform. Our{" "}
-        <Link to="/whatsapp-business-app-vs-api">guide to the WhatsApp Business app and API</Link>
+        <Link to="/whatsapp-business-app-vs-api/">guide to the WhatsApp Business app and API</Link>
         {" "}explains the difference.
       </p>
       <h3>3. Claims you cannot test with your own members</h3>
@@ -133,11 +133,11 @@ export default function ChoosingGymSoftware() {
       <h2>Where GymDesk fits</h2>
       <p>
         We build{" "}
-        <Link to="/gymdesk">GymDesk</Link>
+        <Link to="/gymdesk/">GymDesk</Link>
         {" "}around exactly these three gaps: renewal reminders, enquiry follow-up and member
         balances. It is in beta with pilot gyms, so we would rather you hold it to this
         checklist than take our word for it. The{" "}
-        <Link to="/gym-membership-renewals">note on why memberships lapse quietly</Link>
+        <Link to="/gym-membership-renewals/">note on why memberships lapse quietly</Link>
         {" "}describes the routine it automates, which you can start with a notebook today.
       </p>
     </ArticleLayout>

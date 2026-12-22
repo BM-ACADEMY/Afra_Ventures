@@ -54,14 +54,14 @@ export default function Home() {
               never quite arrived.
             </p>
             <div className="btn-row" style={{ marginTop: '.5rem' }}>
-              <Link className="btn btn-primary btn-arrow" to="/products">
+              <Link className="btn btn-primary btn-arrow" to="/products/">
                 See what we have built
                 <svg className="cta-arrow" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true">
                   <path d="M3 1.5 6.5 5 3 8.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </Link>
               {" "}
-              <Link className="btn btn-ghost" to="/contact">Talk to us</Link>
+              <Link className="btn btn-ghost" to="/contact/">Talk to us</Link>
             </div>
           </div>
           <Panel head={["Registry record", "MCA / India"]}>
@@ -142,7 +142,7 @@ export default function Home() {
           </p>
         </div>
         <div className="ledger">
-          <Link className="ledger-row" to="/gymdesk">
+          <Link className="ledger-row" to="/gymdesk/">
             <span className="idx">01</span>
             <div className="stack-sm" style={{ alignItems: 'flex-start' }}>
               <h3>GymDesk</h3>
@@ -157,7 +157,7 @@ export default function Home() {
             <span className="tail"><span className="arrow" aria-hidden="true">→</span></span>
           </Link>
           {" "}
-          <Link className="ledger-row" to="/nera">
+          <Link className="ledger-row" to="/nera/">
             <span className="idx">02</span>
             <div className="stack-sm" style={{ alignItems: 'flex-start' }}>
               <h3>Getnera</h3>
@@ -171,7 +171,7 @@ export default function Home() {
             <span className="tail"><span className="arrow" aria-hidden="true">→</span></span>
           </Link>
           {" "}
-          <Link className="ledger-row" to="/velai-vaaippu">
+          <Link className="ledger-row" to="/velai-vaaippu/">
             <span className="idx">03</span>
             <div className="stack-sm" style={{ alignItems: 'flex-start' }}>
               <h3>
@@ -311,9 +311,9 @@ export default function Home() {
         title="Have a problem worth solving?"
         text=" Tell us what it costs you today. We will tell you honestly whether software fixes it. "
       >
-        <Link className="btn btn-primary" to="/contact">Start a conversation</Link>
+        <Link className="btn btn-primary" to="/contact/">Start a conversation</Link>
         {" "}
-        <Link className="btn btn-ghost" to="/partners">Partner with us</Link>
+        <Link className="btn btn-ghost" to="/partners/">Partner with us</Link>
       </CtaBand>
     </>
   );
