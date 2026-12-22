@@ -13,7 +13,7 @@ export default function Terms() {
         <div className="stack" style={{ maxWidth: '68ch' }}>
           <p className="eyebrow">Legal</p>
           <h1 style={{ fontSize: 'var(--fs-3xl)' }}>Terms of use</h1>
-          <p className="small muted">Last updated 17 September 2026</p>
+          <p className="small muted">Last updated 18 December 2026</p>
         </div>
       </Band>
       <Band alt>
@@ -57,6 +57,33 @@ export default function Terms() {
           <p>
             Where we link to a site we do not run, we are not responsible for its content or its
             practices. That includes our own product sites, which carry their own terms.
+          </p>
+          <h2>Automated messages on Instagram and Facebook</h2>
+          <p>
+            Some of our brands send automatic replies on Instagram and Facebook. For example, when
+            you comment on a post and ask for a free guide or link, we may send it to you in a
+            direct message. This service is free and is offered only for our own brands.
+          </p>
+          <ul>
+            <li>You only receive a message after you comment or message us first.</li>
+            <li>Reply STOP in the chat at any time and we will not message you again.</li>
+            <li>
+              Guides and links are shared for information only and may change or be withdrawn
+              without notice.
+            </li>
+            <li>
+              You agree not to use these replies to spam, to send abuse, or to try to misuse or
+              overload the service.
+            </li>
+            <li>
+              Messages are sent through Meta; Meta&apos;s own terms also apply to your use of
+              Instagram and Facebook.
+            </li>
+          </ul>
+          <p>
+            What data this involves and how to have it deleted is explained in the{' '}
+            <a href="https://gift.afraventures.in/privacy">privacy policy for automated replies</a>
+            {' '}and on our <Link to="/data-deletion">data deletion</Link> page.
           </p>
           <h2>Liability</h2>
           <p>
