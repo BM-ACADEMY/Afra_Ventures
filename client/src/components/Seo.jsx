@@ -33,6 +33,8 @@ function buildTags({
   // even if the page component forgets to pass the prop.
   const entry = PAGES.find(p => p.file === file);
   if (noindex || entry?.draft || entry?.noindex) tags.push(meta('name', 'robots', 'noindex, nofollow'));
+  // Lets Google show large image previews and full-length snippets.
+  else tags.push(meta('name', 'robots', 'max-image-preview:large, max-snippet:-1'));
   tags.push(
     meta('property', 'og:type', type),
     meta('property', 'og:title', title),
@@ -46,6 +48,13 @@ function buildTags({
   if (image) {
     tags.push(
       meta('property', 'og:image', SITE.url + image),
+      ...(image === SITE.ogImage
+        ? [
+            meta('property', 'og:image:width', '1200'),
+            meta('property', 'og:image:height', '630'),
+            meta('property', 'og:image:alt', SITE.name),
+          ]
+        : []),
       meta('name', 'twitter:image', SITE.url + image),
     );
   }

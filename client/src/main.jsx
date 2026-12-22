@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { createBrowserRouter, matchRoutes } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
+import { PAGES, publicPath } from './config/pages.js';
 import { routes } from './routes';
 // Self-hosted fonts (replaces the Google Fonts @import in site.css).
 import '@fontsource/ibm-plex-sans/400.css';
@@ -22,13 +23,14 @@ import './styles/site.css';
 
 // Old ".html" addresses (bookmarks, shared links, hosts without clean-URL
 // rewrites) show the right pre-rendered page; switch the address bar to the
-// clean URL before the router starts, so it matches that page:
-//   /about.html → /about, /gymdesk.html#what-it-does → /gymdesk#what-it-does, /index.html → /
+// clean URL before the router starts, so it matches that page and its canonical tag:
+//   /about.html → /about/, /gymdesk.html#what-it-does → /gymdesk/#what-it-does, /index.html → /
+// The same goes for a known page opened without its trailing slash: /about → /about/
 const { pathname, search, hash } = window.location;
-if (pathname.endsWith('.html')) {
-  const clean = pathname === '/index.html' ? '/' : pathname.slice(0, -'.html'.length);
-  window.history.replaceState(null, '', clean + search + hash);
-}
+const bare = pathname === '/index.html' ? '/' : pathname.replace(/\.html$/, '');
+const known = PAGES.some(p => p.path === bare && p.file !== '404.html');
+const clean = known ? publicPath(bare) : bare;
+if (clean !== pathname) window.history.replaceState(null, '', clean + search + hash);
 
 // Pages loaded on demand (e.g. /launch): load the one for this address before
 // React takes over its pre-rendered HTML, so the page is not rendered twice.

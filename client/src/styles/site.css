@@ -125,6 +125,8 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 h1 { font-size: var(--fs-4xl); letter-spacing: -.033em; }
+/* What a product is, on the line under its name (same <h1>). */
+.h1-kind { display: block; margin-top: .35rem; font-size: var(--fs-xl); letter-spacing: -.01em; }
 h2 { font-size: var(--fs-3xl); }
 h3 { font-size: var(--fs-xl); letter-spacing: -.015em; }
 h4 { font-size: var(--fs-lg); letter-spacing: -.01em; }

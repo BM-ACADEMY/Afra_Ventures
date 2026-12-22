@@ -11,7 +11,7 @@ import { breadcrumb } from '../lib/jsonld.js';
 const PRODUCTS = [
   {
     stage: 'beta',
-    to: '/gymdesk',
+    to: '/gymdesk/',
     idx: '01',
     name: 'GymDesk',
     chip: 'Beta · in testing',
@@ -19,7 +19,7 @@ const PRODUCTS = [
   },
   {
     stage: 'dev',
-    to: '/nera',
+    to: '/nera/',
     idx: '02',
     name: 'Getnera',
     chip: 'In development',
@@ -27,7 +27,7 @@ const PRODUCTS = [
   },
   {
     stage: 'live',
-    to: '/velai-vaaippu',
+    to: '/velai-vaaippu/',
     idx: '03',
     name: 'Velai Vaaippu',
     chip: 'Live',
@@ -77,21 +77,21 @@ export default function Products() {
                 <td data-label="Built for">Gyms, fitness studios, small chains</td>
                 <td data-label="Core job">Keep members and collect on time, automatically</td>
                 <td data-label="Stage">Beta</td>
-                <td data-label="How to start"><Link to="/gymdesk">Join the pilot</Link></td>
+                <td data-label="How to start"><Link to="/gymdesk/">Join the pilot</Link></td>
               </tr>
               <tr>
                 <td data-label="Product"><strong>Getnera</strong></td>
                 <td data-label="Built for">Any business taking enquiries on WhatsApp</td>
                 <td data-label="Core job">Reply in seconds and follow up without fail</td>
                 <td data-label="Stage">In development</td>
-                <td data-label="How to start"><Link to="/nera">Follow the build</Link></td>
+                <td data-label="How to start"><Link to="/nera/">Follow the build</Link></td>
               </tr>
               <tr>
                 <td data-label="Product"><strong>Velai Vaaippu</strong></td>
                 <td data-label="Built for">Job seekers, students, employers, college placement cells</td>
                 <td data-label="Core job">Assess skills, fill openings, prove placement numbers</td>
                 <td data-label="Stage">Live</td>
-                <td data-label="How to start"><Link to="/velai-vaaippu">Use it today</Link></td>
+                <td data-label="How to start"><Link to="/velai-vaaippu/">Use it today</Link></td>
               </tr>
             </tbody>
           </table>
@@ -138,9 +138,9 @@ export default function Products() {
         title="Need something none of these does?"
         text=" We take on custom product engineering when the problem is a real one. "
       >
-        <Link className="btn btn-primary" to="/contact">Tell us about it</Link>
+        <Link className="btn btn-primary" to="/contact/">Tell us about it</Link>
         {" "}
-        <Link className="btn btn-ghost" to="/technology">How we build</Link>
+        <Link className="btn btn-ghost" to="/technology/">How we build</Link>
       </CtaBand>
     </>
   );

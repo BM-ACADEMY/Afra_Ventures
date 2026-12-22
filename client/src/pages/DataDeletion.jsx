@@ -68,7 +68,7 @@ export default function DataDeletion() {
           <p>
             For data deletion requests or any questions about this process, email{' '}
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. You can also read our full{' '}
-            <Link to="/privacy">Privacy policy</Link>.
+            <Link to="/privacy/">Privacy policy</Link>.
           </p>
           <p className="small muted">
             {SITE.legalName}, CIN {SITE.cin}, {SITE.address.street}, {SITE.address.locality}{' '}
