@@ -25,7 +25,7 @@ const FAQS = [
   },
   {
     q: "What is the Ambedkar Sudar Award PUTSF link?",
-    a: "PUTSF, the Puducherry Urban Transport and Services Foundation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
+    a: "PUTSF, the Puducherry Union Territory Student's Federation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
   },
 ];
 
@@ -95,9 +95,9 @@ export default function AmbedkarSudarAward() {
       </p>
       <h2>Understanding the Ambedkar Sudar Award Given by PUTSF on the 70th Death Anniversary of Dr. B.R. Ambedkar</h2>
       <p>
-        Instituted by the Puducherry Urban Transport and Services Foundation (PUTSF), this
-        award carries profound historical and ideological significance, often commemorating
-        key dates related to Dr. B.R. Ambedkar.
+        Presented by the Puducherry Union Territory Student&apos;s Federation (PUTSF), this award
+        carries profound historical and ideological significance. It was presented on 6 December
+        2026, the 70th death anniversary of Dr. B.R. Ambedkar.
       </p>
       <h3>A Tribute to Dr. Ambedkar&apos;s Vision</h3>
       <p>
@@ -107,7 +107,7 @@ export default function AmbedkarSudarAward() {
       </p>
       <h3>The Role of PUTSF</h3>
       <p>
-        The Puducherry Urban Transport and Services Foundation (PUTSF) plays a vital role in
+        The Puducherry Union Territory Student&apos;s Federation (PUTSF) plays a vital role in
         identifying and honouring exceptional contributors. Their initiative ensures that
         Dr. Ambedkar&apos;s ideals continue to inspire contemporary efforts.
       </p>
@@ -124,7 +124,7 @@ export default function AmbedkarSudarAward() {
         all.
       </blockquote>
       <p>
-        <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Discover PUTSF</a>
+        <a className="btn btn-primary" href="https://www.putsf.com/" target="_blank" rel="noopener noreferrer">Discover PUTSF</a>
       </p>
       <h2>Key Recipients and the Kamarudeen Award Connection</h2>
       <figure style={{ margin: 0 }}>
