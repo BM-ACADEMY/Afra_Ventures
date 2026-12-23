@@ -24,6 +24,22 @@ export default function Insights() {
           </p>
         </div>
         <div style={{ borderTop: '1px solid var(--rule)' }}>
+          <Link className="post-link" to="/ambedkar-sudar-award">
+            <div className="stack-sm">
+              <span className="idx">22 Dec 2026</span>
+              {" "}
+              <Chip stage="dev">Awards</Chip>
+            </div>
+            <div className="stack-sm">
+              <h3>Ambedkar Sudar Award: Excellence in Puducherry</h3>
+              <p className="small muted">
+                Discover the significance of the Ambedkar Sudar Award in Puducherry,
+                recognizing outstanding contributions. Learn about recipients and its impact
+                on AI education and employment.
+              </p>
+            </div>
+          </Link>
+          {" "}
           <Link className="post-link" to="/whatsapp-business-app-vs-api">
             <div className="stack-sm">
               <span className="idx">7 Nov 2026</span>

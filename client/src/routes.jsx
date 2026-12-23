@@ -18,6 +18,7 @@ import CollegePlacementSoftware from './pages/articles/CollegePlacementSoftware.
 import MultiBrandBookkeeping from './pages/articles/MultiBrandBookkeeping.jsx';
 import ChoosingGymSoftware from './pages/articles/ChoosingGymSoftware.jsx';
 import WhatsAppAppVsApi from './pages/articles/WhatsAppAppVsApi.jsx';
+import AmbedkarSudarAward from './pages/articles/AmbedkarSudarAward.jsx';
 import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
 import DataDeletion from './pages/DataDeletion.jsx';
@@ -49,6 +50,7 @@ const COMPONENTS = {
   'multi-brand-bookkeeping.html': MultiBrandBookkeeping,
   'choosing-gym-management-software.html': ChoosingGymSoftware,
   'whatsapp-business-app-vs-api.html': WhatsAppAppVsApi,
+  'ambedkar-sudar-award.html': AmbedkarSudarAward,
   'contact.html': Contact,
   'privacy.html': Privacy,
   'data-deletion.html': DataDeletion,

@@ -28,6 +28,7 @@ export const PAGES = [
   { path: '/multi-brand-bookkeeping', file: 'multi-brand-bookkeeping.html', priority: 0.5 },
   { path: '/choosing-gym-management-software', file: 'choosing-gym-management-software.html', priority: 0.5 },
   { path: '/whatsapp-business-app-vs-api', file: 'whatsapp-business-app-vs-api.html', priority: 0.5 },
+  { path: '/ambedkar-sudar-award', file: 'ambedkar-sudar-award.html', priority: 0.5 },
   { path: '/contact', file: 'contact.html', priority: 0.8 },
   { path: '/privacy', file: 'privacy.html', priority: 0.3 },
   { path: '/data-deletion', file: 'data-deletion.html', priority: 0.3 },
