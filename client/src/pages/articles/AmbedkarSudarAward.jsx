@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import ArticleLayout from '../../components/ArticleLayout.jsx';
 import Faq from '../../components/Faq.jsx';
-import medalPhoto from '../../assets/insights/ambedkar-sudar-award-kamarudeen-medal.webp';
+import presentationPhoto from '../../assets/insights/ambedkar-sudar-award-presentation.webp';
 import plaquePhoto from '../../assets/insights/ambedkar-sudar-award-kamarudeen-plaque.webp';
 
 const WHATSAPP = 'https://wa.me/918056889971';
@@ -49,10 +49,10 @@ export default function AmbedkarSudarAward() {
     >
       <figure style={{ margin: 0 }}>
         <img
-          src={medalPhoto}
-          alt="Kamarudeen holding the Ambedkar Sudar Award medal, with the award plaque on his desk"
+          src={presentationPhoto}
+          alt="Kamarudeen on stage receiving the Ambedkar Sudar Award plaque and certificate"
           width="1200"
-          height="998"
+          height="800"
           style={{ display: 'block', height: 'auto' }}
         />
       </figure>
