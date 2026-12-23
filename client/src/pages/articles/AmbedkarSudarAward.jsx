@@ -4,6 +4,8 @@ import Faq from '../../components/Faq.jsx';
 import medalPhoto from '../../assets/insights/ambedkar-sudar-award-kamarudeen-medal.webp';
 import plaquePhoto from '../../assets/insights/ambedkar-sudar-award-kamarudeen-plaque.webp';
 
+const WHATSAPP = 'https://wa.me/918056889971';
+
 const FAQS = [
   {
     q: "Who received the Ambedkar Sudar Award in Puducherry for AI education and employment work?",
@@ -23,7 +25,7 @@ const FAQS = [
   },
   {
     q: "What is the Ambedkar Sudar Award PUTSF link?",
-    a: "PUTSF, the Puducherry Union Territory Students Federation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
+    a: "PUTSF, the Puducherry Urban Transport and Services Foundation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
   },
 ];
 
@@ -39,7 +41,7 @@ export default function AmbedkarSudarAward() {
       lede="The Ambedkar Sudar Award stands as a beacon of recognition for exceptional achievements in Puducherry, particularly in fields driving societal progress. This blog post delves into the essence of this prestigious award, its connection to Dr. B.R. Ambedkar's legacy, and its growing influence on areas like AI education in Puducherry."
       actions={
         <>
-          <a className="btn btn-primary" href="https://wa.me/918056889971" target="_blank" rel="noopener noreferrer">Contact Afraventures</a>
+          <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Contact Afraventures</a>
           {" "}
           <Link className="btn btn-ghost" to="/insights">More notes</Link>
         </>
@@ -53,7 +55,6 @@ export default function AmbedkarSudarAward() {
           height="998"
           style={{ display: 'block', height: 'auto' }}
         />
-        <figcaption className="small muted">Kamarudeen with the Ambedkar Sudar Award medal and plaque, 2026.</figcaption>
       </figure>
       <p>
         In the vibrant landscape of Pondicherry, recognition for significant contributions
@@ -89,9 +90,12 @@ export default function AmbedkarSudarAward() {
         Puducherry&apos;s technological future and economic growth, encouraging more
         stakeholders to invest in these vital areas.
       </p>
+      <p>
+        <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Learn More</a>
+      </p>
       <h2>Understanding the Ambedkar Sudar Award Given by PUTSF on the 70th Death Anniversary of Dr. B.R. Ambedkar</h2>
       <p>
-        Instituted by the Puducherry Union Territory Students Federation (PUTSF), this
+        Instituted by the Puducherry Urban Transport and Services Foundation (PUTSF), this
         award carries profound historical and ideological significance, often commemorating
         key dates related to Dr. B.R. Ambedkar.
       </p>
@@ -103,7 +107,7 @@ export default function AmbedkarSudarAward() {
       </p>
       <h3>The Role of PUTSF</h3>
       <p>
-        The Puducherry Union Territory Students Federation (PUTSF) plays a vital role in
+        The Puducherry Urban Transport and Services Foundation (PUTSF) plays a vital role in
         identifying and honouring exceptional contributors. Their initiative ensures that
         Dr. Ambedkar&apos;s ideals continue to inspire contemporary efforts.
       </p>
@@ -119,6 +123,9 @@ export default function AmbedkarSudarAward() {
         particularly meaningful, reflecting on his life&apos;s work for the upliftment of
         all.
       </blockquote>
+      <p>
+        <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Discover PUTSF</a>
+      </p>
       <h2>Key Recipients and the Kamarudeen Award Connection</h2>
       <figure style={{ margin: 0 }}>
         <img
@@ -129,7 +136,6 @@ export default function AmbedkarSudarAward() {
           style={{ display: 'block', height: 'auto' }}
           loading="lazy"
         />
-        <figcaption className="small muted">The plaque marks the 70th death anniversary of Dr. B.R. Ambedkar.</figcaption>
       </figure>
       <p>
         This award has been bestowed upon numerous individuals and organisations making
@@ -186,6 +192,9 @@ export default function AmbedkarSudarAward() {
           </tbody>
         </table>
       </div>
+      <p>
+        <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">See Past Recipients</a>
+      </p>
       <h2>Conclusion</h2>
       <p>
         The Ambedkar Sudar Award serves as a vital mechanism for acknowledging and
