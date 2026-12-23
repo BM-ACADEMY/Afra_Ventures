@@ -1,6 +1,8 @@
 import { Link } from 'react-router';
 import ArticleLayout from '../../components/ArticleLayout.jsx';
 import Faq from '../../components/Faq.jsx';
+import medalPhoto from '../../assets/insights/ambedkar-sudar-award-kamarudeen-medal.webp';
+import plaquePhoto from '../../assets/insights/ambedkar-sudar-award-kamarudeen-plaque.webp';
 
 const FAQS = [
   {
@@ -21,7 +23,7 @@ const FAQS = [
   },
   {
     q: "What is the Ambedkar Sudar Award PUTSF link?",
-    a: "PUTSF, the Puducherry Urban Transport and Services Foundation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
+    a: "PUTSF, the Puducherry Union Territory Students Federation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
   },
 ];
 
@@ -43,6 +45,16 @@ export default function AmbedkarSudarAward() {
         </>
       }
     >
+      <figure style={{ margin: 0 }}>
+        <img
+          src={medalPhoto}
+          alt="Kamarudeen holding the Ambedkar Sudar Award medal, with the award plaque on his desk"
+          width="1200"
+          height="998"
+          style={{ display: 'block', height: 'auto' }}
+        />
+        <figcaption className="small muted">Kamarudeen with the Ambedkar Sudar Award medal and plaque, 2026.</figcaption>
+      </figure>
       <p>
         In the vibrant landscape of Pondicherry, recognition for significant contributions
         plays a crucial role in fostering innovation and social development. This award is
@@ -79,7 +91,7 @@ export default function AmbedkarSudarAward() {
       </p>
       <h2>Understanding the Ambedkar Sudar Award Given by PUTSF on the 70th Death Anniversary of Dr. B.R. Ambedkar</h2>
       <p>
-        Instituted by the Puducherry Urban Transport and Services Foundation (PUTSF), this
+        Instituted by the Puducherry Union Territory Students Federation (PUTSF), this
         award carries profound historical and ideological significance, often commemorating
         key dates related to Dr. B.R. Ambedkar.
       </p>
@@ -91,7 +103,7 @@ export default function AmbedkarSudarAward() {
       </p>
       <h3>The Role of PUTSF</h3>
       <p>
-        The Puducherry Urban Transport and Services Foundation (PUTSF) plays a vital role in
+        The Puducherry Union Territory Students Federation (PUTSF) plays a vital role in
         identifying and honouring exceptional contributors. Their initiative ensures that
         Dr. Ambedkar&apos;s ideals continue to inspire contemporary efforts.
       </p>
@@ -108,6 +120,17 @@ export default function AmbedkarSudarAward() {
         all.
       </blockquote>
       <h2>Key Recipients and the Kamarudeen Award Connection</h2>
+      <figure style={{ margin: 0 }}>
+        <img
+          src={plaquePhoto}
+          alt="Kamarudeen at his desk beside the Ambedkar Sudar Award plaque"
+          width="1200"
+          height="998"
+          style={{ display: 'block', height: 'auto' }}
+          loading="lazy"
+        />
+        <figcaption className="small muted">The plaque marks the 70th death anniversary of Dr. B.R. Ambedkar.</figcaption>
+      </figure>
       <p>
         This award has been bestowed upon numerous individuals and organisations making
         significant strides. Sometimes, related awards like the Kamarudeen award might also
