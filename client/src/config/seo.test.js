@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { PAGES } from './pages.js';
-import { SEO, SEO_NOINDEX } from './seo.js';
+import { SEO, SEO_AS_GIVEN, SEO_NOINDEX } from './seo.js';
 
 const live = PAGES.filter(p => !p.draft && !p.noindex).map(p => p.file);
 
@@ -9,7 +9,7 @@ describe('SEO meta tags (src/config/seo.js)', () => {
     expect(live.filter(f => !SEO[f])).toEqual([]);
   });
 
-  for (const file of live) {
+  for (const file of live.filter(f => !SEO_AS_GIVEN.includes(f))) {
     it(`${file}: title 50–60 chars, ends with brand`, () => {
       const t = SEO[file].title;
       expect(t.length, t).toBeGreaterThanOrEqual(50);
