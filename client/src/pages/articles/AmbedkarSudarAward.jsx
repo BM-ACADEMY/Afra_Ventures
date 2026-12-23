@@ -13,7 +13,7 @@ const FAQS = [
   },
   {
     q: "Is the Ambedkar Sudar Award given by PUTSF on the 70th death anniversary of Dr. B.R. Ambedkar?",
-    a: "Yes, the PUTSF confers the Ambedkar Sudar Award, often commemorating significant dates related to Dr. B.R. Ambedkar, including anniversaries of his passing, to honour his legacy and promote his ideals.",
+    a: "Yes. The Puducherry Union Territory Student's Federation (PUTSF) presented the Ambedkar Sudar Award on 6 December 2026, the 70th death anniversary of Dr. B.R. Ambedkar, to honour his legacy and promote his ideals.",
   },
   {
     q: "How does the Ambedkar Sudar Award promote AI education and employment in Puducherry?",
@@ -25,7 +25,7 @@ const FAQS = [
   },
   {
     q: "What is the Ambedkar Sudar Award PUTSF link?",
-    a: "PUTSF, the Puducherry Union Territory Student's Federation, is an organisation that confers the Ambedkar Sudar Award, signifying their commitment to recognising advancements in areas aligned with Dr. Ambedkar's ideals.",
+    a: "PUTSF stands for Puducherry Union Territory Student's Federation. It is an independent student organisation that advocates for student rights and needs in the Union Territory, and it presented the Ambedkar Sudar Award.",
   },
 ];
 
@@ -107,9 +107,10 @@ export default function AmbedkarSudarAward() {
       </p>
       <h3>The Role of PUTSF</h3>
       <p>
-        The Puducherry Union Territory Student&apos;s Federation (PUTSF) plays a vital role in
-        identifying and honouring exceptional contributors. Their initiative ensures that
-        Dr. Ambedkar&apos;s ideals continue to inspire contemporary efforts.
+        The Puducherry Union Territory Student&apos;s Federation (PUTSF) is an independent student
+        organisation that advocates for student rights and needs in the Union Territory. By
+        presenting this award, it helps keep Dr. Ambedkar&apos;s ideals alive in contemporary
+        efforts.
       </p>
       <h3>Broader Social Impact</h3>
       <p>
