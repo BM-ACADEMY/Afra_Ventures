@@ -29,6 +29,7 @@ export const PAGES = [
   { path: '/choosing-gym-management-software', file: 'choosing-gym-management-software.html', priority: 0.5 },
   { path: '/whatsapp-business-app-vs-api', file: 'whatsapp-business-app-vs-api.html', priority: 0.5 },
   { path: '/ambedkar-sudar-award', file: 'ambedkar-sudar-award.html', priority: 0.5 },
+  { path: '/new-year-wishes-for-business-owners-2027', file: 'new-year-wishes-for-business-owners-2027.html', priority: 0.5 },
   { path: '/contact', file: 'contact.html', priority: 0.8 },
   { path: '/privacy', file: 'privacy.html', priority: 0.3 },
   { path: '/data-deletion', file: 'data-deletion.html', priority: 0.3 },

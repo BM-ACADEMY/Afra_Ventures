@@ -19,6 +19,7 @@ import MultiBrandBookkeeping from './pages/articles/MultiBrandBookkeeping.jsx';
 import ChoosingGymSoftware from './pages/articles/ChoosingGymSoftware.jsx';
 import WhatsAppAppVsApi from './pages/articles/WhatsAppAppVsApi.jsx';
 import AmbedkarSudarAward from './pages/articles/AmbedkarSudarAward.jsx';
+import NewYearWishes2027 from './pages/articles/NewYearWishes2027.jsx';
 import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
 import DataDeletion from './pages/DataDeletion.jsx';
@@ -51,6 +52,7 @@ const COMPONENTS = {
   'choosing-gym-management-software.html': ChoosingGymSoftware,
   'whatsapp-business-app-vs-api.html': WhatsAppAppVsApi,
   'ambedkar-sudar-award.html': AmbedkarSudarAward,
+  'new-year-wishes-for-business-owners-2027.html': NewYearWishes2027,
   'contact.html': Contact,
   'privacy.html': Privacy,
   'data-deletion.html': DataDeletion,
