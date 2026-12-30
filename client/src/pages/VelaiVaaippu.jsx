@@ -31,7 +31,10 @@ export default function VelaiVaaippu() {
               Product 03 ·{" "}
               <Chip stage="live" style={{ marginLeft: '.2rem' }}>Live</Chip>
             </p>
-            <h1>Velai Vaaippu</h1>
+            <h1>
+              Velai Vaaippu{' '}
+              <span className="h1-kind">Recruitment and college placement software</span>
+            </h1>
             <p className="lede tamil" style={{ fontSize: '1.15rem', color: 'var(--ink-3)', marginTop: '-.35rem' }}>
               வேலை வாய்ப்பு
             </p>
@@ -45,7 +48,7 @@ export default function VelaiVaaippu() {
                 Open velaivaaipu.in
               </a>
               {" "}
-              <Link className="btn btn-ghost" to="/contact?topic=colleges">For colleges</Link>
+              <Link className="btn btn-ghost" to="/contact/?topic=colleges">For colleges</Link>
             </div>
           </div>
           <Panel head={["Status", "Live"]}>
@@ -329,7 +332,7 @@ export default function VelaiVaaippu() {
           </div>
         </div>
         <div className="btn-row">
-          <Link className="btn btn-primary" to="/contact?topic=colleges">
+          <Link className="btn btn-primary" to="/contact/?topic=colleges">
             Talk to us about your placement cell
           </Link>
         </div>
@@ -482,7 +485,7 @@ export default function VelaiVaaippu() {
       >
         <a className="btn btn-primary" href="https://velaivaaipu.in" rel="noopener">Open the platform</a>
         {" "}
-        <Link className="btn btn-ghost" to="/college-placement-software">
+        <Link className="btn btn-ghost" to="/college-placement-software/">
           What placement cells need
         </Link>
       </CtaBand>

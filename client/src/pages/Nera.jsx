@@ -32,14 +32,17 @@ export default function Nera() {
               Product 02 ·{" "}
               <Chip stage="dev" style={{ marginLeft: '.2rem' }}>In development</Chip>
             </p>
-            <h1>Getnera</h1>
+            <h1>
+              Getnera{' '}
+              <span className="h1-kind">WhatsApp business automation</span>
+            </h1>
             <p className="lede">
               WhatsApp automation for businesses that lose customers to a slow reply. Every message
               answered in seconds, every enquiry followed up, every campaign sent on approved
               templates.
             </p>
             <div className="btn-row" style={{ marginTop: '.5rem' }}>
-              <Link className="btn btn-primary" to="/contact?topic=nera">Talk to us about Getnera</Link>
+              <Link className="btn btn-primary" to="/contact/?topic=nera">Talk to us about Getnera</Link>
               {" "}
               <a className="btn btn-ghost" href="https://getnera.in" target="_blank" rel="noopener noreferrer">Visit getnera.in</a>
               {" "}
@@ -321,14 +324,18 @@ export default function Nera() {
             against WhatsApp's own rules, and it does not work.
           </p>
         </Notice>
+        <p className="prose">
+          Not sure you need automation yet? Read{' '}
+          <Link to="/whatsapp-business-app-vs-api/">WhatsApp Business app or the API: which one do your enquiries need?</Link>
+        </p>
       </Band>
       <CtaBand
         title="Losing enquiries to a slow reply?"
         text=" Tell us how many messages you get in a week, and who answers them today. "
       >
-        <Link className="btn btn-primary" to="/contact?topic=nera">Get in touch</Link>
+        <Link className="btn btn-primary" to="/contact/?topic=nera">Get in touch</Link>
         {" "}
-        <Link className="btn btn-ghost" to="/products">Other products</Link>
+        <Link className="btn btn-ghost" to="/products/">Other products</Link>
       </CtaBand>
     </>
   );

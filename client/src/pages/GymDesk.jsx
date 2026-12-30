@@ -78,14 +78,17 @@ export default function GymDesk() {
               Product 01 ·{" "}
               <Chip stage="beta" style={{ marginLeft: '.2rem' }}>Beta · in testing</Chip>
             </p>
-            <h1>GymDesk</h1>
+            <h1>
+              GymDesk{' '}
+              <span className="h1-kind">Gym management software</span>
+            </h1>
             <p className="lede">
               Gym management software that runs your renewals and follow-ups on autopilot — so
               members stop lapsing quietly, payments arrive on time, and no walk-in enquiry is ever
               forgotten.
             </p>
             <div className="btn-row" style={{ marginTop: '.5rem' }}>
-              <Link className="btn btn-primary" to="/contact?topic=gymdesk">Apply for the pilot</Link>
+              <Link className="btn btn-primary" to="/contact/?topic=gymdesk">Apply for the pilot</Link>
               {" "}
               <a className="btn btn-ghost" href="#what-it-is">How it works</a>
             </div>
@@ -558,7 +561,7 @@ export default function GymDesk() {
           </Card>
         </div>
         <div className="btn-row">
-          <Link className="btn btn-primary" to="/contact?topic=gymdesk">Apply for the pilot</Link>
+          <Link className="btn btn-primary" to="/contact/?topic=gymdesk">Apply for the pilot</Link>
         </div>
       </Band>
       <Band alt wrap="stack-lg">
@@ -567,14 +570,19 @@ export default function GymDesk() {
           <h2>About GymDesk.</h2>
         </div>
         <Faq className="faq narrow" items={FAQ} />
+        <p className="prose">
+          Still comparing options? Read{' '}
+          <Link to="/choosing-gym-management-software/">how to choose gym management software in India</Link>{' '}
+          or <Link to="/gym-membership-renewals/">why gym memberships lapse quietly</Link>.
+        </p>
       </Band>
       <CtaBand
         title="Run a gym in Puducherry or Tamil Nadu?"
         text=" We will come to you, look at your register, and tell you whether this helps. "
       >
-        <Link className="btn btn-primary" to="/contact?topic=gymdesk">Apply for the pilot</Link>
+        <Link className="btn btn-primary" to="/contact/?topic=gymdesk">Apply for the pilot</Link>
         {" "}
-        <Link className="btn btn-ghost" to="/products">Other products</Link>
+        <Link className="btn btn-ghost" to="/products/">Other products</Link>
       </CtaBand>
     </>
   );
