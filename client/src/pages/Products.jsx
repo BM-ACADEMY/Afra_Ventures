@@ -3,15 +3,16 @@ import Band from '../components/Band.jsx';
 import { Card } from '../components/Card.jsx';
 import Chip from '../components/Chip.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Seo from '../components/Seo.jsx';
 import StageFilter from '../components/StageFilter.jsx';
-import { breadcrumb } from '../lib/jsonld.js';
+import { breadcrumb, faqPage, itemList } from '../lib/jsonld.js';
 
 // Product rows, filtered by stage in <StageFilter>.
 const PRODUCTS = [
   {
     stage: 'beta',
-    to: '/gymdesk',
+    to: '/gymdesk/',
     idx: '01',
     name: 'GymDesk',
     chip: 'Beta · in testing',
@@ -19,7 +20,7 @@ const PRODUCTS = [
   },
   {
     stage: 'dev',
-    to: '/nera',
+    to: '/nera/',
     idx: '02',
     name: 'Getnera',
     chip: 'In development',
@@ -27,11 +28,30 @@ const PRODUCTS = [
   },
   {
     stage: 'live',
-    to: '/velai-vaaippu',
+    to: '/velai-vaaippu/',
     idx: '03',
     name: 'Velai Vaaippu',
     chip: 'Live',
     text: 'A jobs platform serving job seekers, employer companies and college placement cells. Free skill assessment, resume builder and job matching for seekers and students; placement tracking, company invitations and drive management for colleges; assessed shortlists for employers. Paid plans for colleges and for employers hiring at volume.',
+  },
+];
+
+const FAQ = [
+  {
+    q: "What software products does Afra Ventures make?",
+    a: "Afra Ventures makes three products: GymDesk, gym management software for members, attendance, payments and renewals; Getnera, WhatsApp automation that answers enquiries and follows up; and Velai Vaaippu, a jobs and campus placement platform for job seekers, employers and colleges.",
+  },
+  {
+    q: "Which product should a gym use?",
+    a: "GymDesk. It keeps members, plans, attendance, payments and enquiries in one place, and sends renewal reminders and enquiry follow-ups automatically. It works for a single gym or for several branches under one owner.",
+  },
+  {
+    q: "Which product should a college placement cell use?",
+    a: "Velai Vaaippu. It tracks every eligible student through the academic year, lets the cell invite companies and run drives, and produces placement numbers from the records themselves.",
+  },
+  {
+    q: "What if none of these products fits my business?",
+    a: "We also build custom software for businesses and institutions, and maintain it after launch. Tell us what goes wrong today and we will say whether we are the right people to fix it.",
   },
 ];
 
@@ -42,6 +62,8 @@ export default function Products() {
         file="products.html"
         jsonLd={[
           breadcrumb(["Products", "products.html"]),
+          itemList('Afra Ventures software products', PRODUCTS.map(p => [p.name, `${p.to.replaceAll('/', '')}.html`])),
+          faqPage(FAQ),
         ]}
       />
       <Band wrap="stack-lg">
@@ -77,21 +99,21 @@ export default function Products() {
                 <td data-label="Built for">Gyms, fitness studios, small chains</td>
                 <td data-label="Core job">Keep members and collect on time, automatically</td>
                 <td data-label="Stage">Beta</td>
-                <td data-label="How to start"><Link to="/gymdesk">Join the pilot</Link></td>
+                <td data-label="How to start"><Link to="/gymdesk/">Join the pilot</Link></td>
               </tr>
               <tr>
                 <td data-label="Product"><strong>Getnera</strong></td>
                 <td data-label="Built for">Any business taking enquiries on WhatsApp</td>
                 <td data-label="Core job">Reply in seconds and follow up without fail</td>
                 <td data-label="Stage">In development</td>
-                <td data-label="How to start"><Link to="/nera">Follow the build</Link></td>
+                <td data-label="How to start"><Link to="/nera/">Follow the build</Link></td>
               </tr>
               <tr>
                 <td data-label="Product"><strong>Velai Vaaippu</strong></td>
                 <td data-label="Built for">Job seekers, students, employers, college placement cells</td>
                 <td data-label="Core job">Assess skills, fill openings, prove placement numbers</td>
                 <td data-label="Stage">Live</td>
-                <td data-label="How to start"><Link to="/velai-vaaippu">Use it today</Link></td>
+                <td data-label="How to start"><Link to="/velai-vaaippu/">Use it today</Link></td>
               </tr>
             </tbody>
           </table>
@@ -134,13 +156,20 @@ export default function Products() {
           </Card>
         </div>
       </Band>
+      <Band wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Common questions</p>
+          <h2>Choosing between them.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
+      </Band>
       <CtaBand
         title="Need something none of these does?"
         text=" We take on custom product engineering when the problem is a real one. "
       >
-        <Link className="btn btn-primary" to="/contact">Tell us about it</Link>
+        <Link className="btn btn-primary" to="/contact/">Tell us about it</Link>
         {" "}
-        <Link className="btn btn-ghost" to="/technology">How we build</Link>
+        <Link className="btn btn-ghost" to="/technology/">How we build</Link>
       </CtaBand>
     </>
   );

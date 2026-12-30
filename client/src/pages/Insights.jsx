@@ -3,7 +3,17 @@ import Band from '../components/Band.jsx';
 import Chip from '../components/Chip.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Seo from '../components/Seo.jsx';
-import { breadcrumb } from '../lib/jsonld.js';
+import { breadcrumb, itemList } from '../lib/jsonld.js';
+
+// Same order as the list below, for the ItemList JSON-LD.
+const POSTS = [
+  ['Ambedkar Sudar Award: Excellence in Puducherry', 'ambedkar-sudar-award.html'],
+  ['WhatsApp Business app or the API: which one do your enquiries need?', 'whatsapp-business-app-vs-api.html'],
+  ['How to choose gym management software in India', 'choosing-gym-management-software.html'],
+  ['Why gym memberships lapse quietly — and what to do about it', 'gym-membership-renewals.html'],
+  ['What a college placement cell actually needs from software', 'college-placement-software.html'],
+  ['Running several brands on one set of books', 'multi-brand-bookkeeping.html'],
+];
 
 export default function Insights() {
   return (
@@ -12,6 +22,7 @@ export default function Insights() {
         file="insights.html"
         jsonLd={[
           breadcrumb(["Insights", "insights.html"]),
+          itemList("Afra Ventures insights", POSTS),
         ]}
       />
       <Band wrap="stack-lg">
@@ -24,7 +35,7 @@ export default function Insights() {
           </p>
         </div>
         <div style={{ borderTop: '1px solid var(--rule)' }}>
-          <Link className="post-link" to="/ambedkar-sudar-award">
+          <Link className="post-link" to="/ambedkar-sudar-award/">
             <div className="stack-sm">
               <span className="idx">22 Dec 2026</span>
               {" "}
@@ -40,7 +51,7 @@ export default function Insights() {
             </div>
           </Link>
           {" "}
-          <Link className="post-link" to="/whatsapp-business-app-vs-api">
+          <Link className="post-link" to="/whatsapp-business-app-vs-api/">
             <div className="stack-sm">
               <span className="idx">7 Nov 2026</span>
               {" "}
@@ -55,7 +66,7 @@ export default function Insights() {
             </div>
           </Link>
           {" "}
-          <Link className="post-link" to="/choosing-gym-management-software">
+          <Link className="post-link" to="/choosing-gym-management-software/">
             <div className="stack-sm">
               <span className="idx">7 Nov 2026</span>
               {" "}
@@ -70,7 +81,7 @@ export default function Insights() {
             </div>
           </Link>
           {" "}
-          <Link className="post-link" to="/gym-membership-renewals">
+          <Link className="post-link" to="/gym-membership-renewals/">
             <div className="stack-sm">
               <span className="idx">17 Sep 2026</span>
               {" "}
@@ -86,7 +97,7 @@ export default function Insights() {
             </div>
           </Link>
           {" "}
-          <Link className="post-link" to="/college-placement-software">
+          <Link className="post-link" to="/college-placement-software/">
             <div className="stack-sm">
               <span className="idx">17 Sep 2026</span>
               {" "}
@@ -101,7 +112,7 @@ export default function Insights() {
             </div>
           </Link>
           {" "}
-          <Link className="post-link" to="/multi-brand-bookkeeping">
+          <Link className="post-link" to="/multi-brand-bookkeeping/">
             <div className="stack-sm">
               <span className="idx">17 Sep 2026</span>
               {" "}
@@ -122,7 +133,7 @@ export default function Insights() {
         title="Want the next one?"
         text=" Write to us and we will send new notes as they are published. Nothing else. "
       >
-        <Link className="btn btn-primary" to="/contact?topic=insights">Ask to be added</Link>
+        <Link className="btn btn-primary" to="/contact/?topic=insights">Ask to be added</Link>
       </CtaBand>
     </>
   );

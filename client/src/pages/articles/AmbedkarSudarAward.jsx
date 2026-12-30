@@ -38,12 +38,14 @@ export default function AmbedkarSudarAward() {
       crumb="Ambedkar Sudar Award"
       topic="Awards &amp; Recognition"
       datePublished="2026-12-22"
+      image={presentationPhoto}
+      faq={FAQS}
       lede="The Ambedkar Sudar Award stands as a beacon of recognition for exceptional achievements in Puducherry, particularly in fields driving societal progress. This blog post delves into the essence of this prestigious award, its connection to Dr. B.R. Ambedkar's legacy, and its growing influence on areas like AI education in Puducherry."
       actions={
         <>
           <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Contact Afraventures</a>
           {" "}
-          <Link className="btn btn-ghost" to="/insights">More notes</Link>
+          <Link className="btn btn-ghost" to="/insights/">More notes</Link>
         </>
       }
     >

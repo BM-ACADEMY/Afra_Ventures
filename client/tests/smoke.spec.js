@@ -41,7 +41,7 @@ for (const page of LIVE) {
       const current = p.locator('header.masthead a[aria-current="page"]');
       if (NAV.has(page.file)) {
         await expect(current).toHaveCount(1);
-        await expect(current).toHaveAttribute('href', page.path);
+        await expect(current).toHaveAttribute('href', served(page.path));
       } else {
         await expect(current).toHaveCount(0);
       }

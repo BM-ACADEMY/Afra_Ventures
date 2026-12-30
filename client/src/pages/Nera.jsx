@@ -3,9 +3,33 @@ import Band from '../components/Band.jsx';
 import { Card, Panel } from '../components/Card.jsx';
 import Chip from '../components/Chip.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Notice from '../components/Notice.jsx';
 import Seo from '../components/Seo.jsx';
-import { breadcrumb, softwareApp } from '../lib/jsonld.js';
+import { breadcrumb, faqPage, softwareApp } from '../lib/jsonld.js';
+
+const FAQ = [
+  {
+    q: "What is Getnera?",
+    a: "Getnera is WhatsApp automation software from Afra Ventures, a software company in Puducherry, India. It answers incoming WhatsApp enquiries from what it knows about your business, follows up with people who go quiet, and sends campaigns to your own opted-in customers on Meta-approved templates.",
+  },
+  {
+    q: "Does Getnera use the official WhatsApp API?",
+    a: "Yes. Getnera is built on the official WhatsApp Business Cloud API, not on an unofficial tool that automates a phone. Unofficial tools are cheaper, but they get numbers banned.",
+  },
+  {
+    q: "Can my staff take over a conversation?",
+    a: "Yes, at any point. The customer can ask for a person, your staff can step in mid-conversation, or a rule you set can hand it over.",
+  },
+  {
+    q: "Where do the automated answers come from?",
+    a: "From a knowledge base of your own services, prices and policies. Where the assistant does not know the answer, it says so and fetches a person rather than guessing.",
+  },
+  {
+    q: "Can Getnera send messages to a purchased contact list?",
+    a: "No. It sends only to people who have opted in or have messaged you first, and opt-outs are honoured immediately and permanently.",
+  },
+];
 
 export default function Nera() {
   return (
@@ -23,6 +47,7 @@ export default function Nera() {
             releaseNotes: "In development — inbound reply and follow-up underway, outbound campaigns next.",
             sameAs: ["https://getnera.in/"],
           }),
+          faqPage(FAQ),
         ]}
       />
       <section className="hero">
@@ -32,14 +57,17 @@ export default function Nera() {
               Product 02 ·{" "}
               <Chip stage="dev" style={{ marginLeft: '.2rem' }}>In development</Chip>
             </p>
-            <h1>Getnera</h1>
+            <h1>
+              Getnera{' '}
+              <span className="h1-kind">WhatsApp business automation</span>
+            </h1>
             <p className="lede">
               WhatsApp automation for businesses that lose customers to a slow reply. Every message
               answered in seconds, every enquiry followed up, every campaign sent on approved
               templates.
             </p>
             <div className="btn-row" style={{ marginTop: '.5rem' }}>
-              <Link className="btn btn-primary" to="/contact?topic=nera">Talk to us about Getnera</Link>
+              <Link className="btn btn-primary" to="/contact/?topic=nera">Talk to us about Getnera</Link>
               {" "}
               <a className="btn btn-ghost" href="https://getnera.in" target="_blank" rel="noopener noreferrer">Visit getnera.in</a>
               {" "}
@@ -321,14 +349,25 @@ export default function Nera() {
             against WhatsApp's own rules, and it does not work.
           </p>
         </Notice>
+        <p className="prose">
+          Not sure you need automation yet? Read{' '}
+          <Link to="/whatsapp-business-app-vs-api/">WhatsApp Business app or the API: which one do your enquiries need?</Link>
+        </p>
+      </Band>
+      <Band wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Questions</p>
+          <h2>About Getnera.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
       </Band>
       <CtaBand
         title="Losing enquiries to a slow reply?"
         text=" Tell us how many messages you get in a week, and who answers them today. "
       >
-        <Link className="btn btn-primary" to="/contact?topic=nera">Get in touch</Link>
+        <Link className="btn btn-primary" to="/contact/?topic=nera">Get in touch</Link>
         {" "}
-        <Link className="btn btn-ghost" to="/products">Other products</Link>
+        <Link className="btn btn-ghost" to="/products/">Other products</Link>
       </CtaBand>
     </>
   );

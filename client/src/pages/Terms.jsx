@@ -83,7 +83,7 @@ export default function Terms() {
           <p>
             What data this involves and how to have it deleted is explained in the{' '}
             <a href="https://gift.afraventures.in/privacy">privacy policy for automated replies</a>
-            {' '}and on our <Link to="/data-deletion">data deletion</Link> page.
+            {' '}and on our <Link to="/data-deletion/">data deletion</Link> page.
           </p>
           <h2>Liability</h2>
           <p>
@@ -94,7 +94,7 @@ export default function Terms() {
           <h2>Privacy</h2>
           <p>
             How we handle personal information is set out in our{" "}
-            <Link to="/privacy">privacy policy</Link>
+            <Link to="/privacy/">privacy policy</Link>
             .
           </p>
           <h2>Governing law</h2>

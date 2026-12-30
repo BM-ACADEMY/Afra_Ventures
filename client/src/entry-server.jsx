@@ -6,6 +6,7 @@ import { routes } from './routes';
 import { HeadContext, renderHead } from './components/Seo.jsx';
 
 export { BUILD_PAGES, DRAFT_FILES, PAGES } from './config/pages.js';
+export { SEO } from './config/seo.js';
 export { SITE } from './config/site.js';
 
 const handler = createStaticHandler(routes);

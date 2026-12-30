@@ -148,7 +148,7 @@ export default function Privacy() {
             <strong>How to contact us or request deletion.</strong> For any privacy question or to
             request deletion of your Instagram or Facebook data, email{' '}
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a> or follow the steps on our{' '}
-            <Link to="/data-deletion">Data deletion</Link> page.
+            <Link to="/data-deletion/">Data deletion</Link> page.
           </p>
           <h2>Security</h2>
           <p>

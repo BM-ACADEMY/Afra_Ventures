@@ -15,8 +15,23 @@ export const organization = () => ({
   name: SITE.name,
   legalName: SITE.legalName,
   url: `${SITE.url}/`,
+  logo: `${SITE.url}/icon-512.png`,
+  image: SITE.url + SITE.ogImage,
   email: SITE.email,
   telephone: SITE.phoneTel,
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer support',
+    telephone: SITE.phoneTel,
+    email: SITE.email,
+    areaServed: 'IN',
+  },
+  numberOfEmployees: { '@type': 'QuantitativeValue', value: 12 },
+  // Brands the company operates, as stated on the About page.
+  brand: [
+    { '@type': 'Brand', name: 'CoreTalents', url: 'https://coretalents.in' },
+    { '@type': 'Brand', name: 'The Plot One', url: 'https://theplotone.com' },
+  ],
   foundingDate: SITE.foundingDate,
   description: SITE.description,
   identifier: { '@type': 'PropertyValue', propertyID: 'CIN', value: SITE.cin },
@@ -95,10 +110,12 @@ export const softwareApp = ({ name, file, category, description, releaseNotes, s
   publisher: { '@id': ORG_ID },
 });
 
-export const article = ({ headline, description, file, datePublished, dateModified }) => ({
+// image: site path of the article's own photo; the share image when it has none.
+export const article = ({ headline, description, file, datePublished, dateModified, image }) => ({
   ...ctx('Article'),
   headline,
   description,
+  image: SITE.url + (image || SITE.ogImage),
   url: pageUrl(file),
   datePublished,
   dateModified,
@@ -111,4 +128,30 @@ export const contactPage = file => ({
   ...ctx('ContactPage'),
   url: pageUrl(file),
   about: { '@id': ORG_ID },
+});
+
+// Listing pages (Products, Insights). items: [[name, file], …] in the order shown.
+export const itemList = (name, items) => ({
+  ...ctx('ItemList'),
+  name,
+  itemListElement: items.map(([itemName, file], i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: itemName,
+    url: pageUrl(file),
+  })),
+});
+
+export const service = ({ name, serviceType, file, description }) => ({
+  ...ctx('Service'),
+  name,
+  serviceType,
+  description,
+  url: pageUrl(file),
+  provider: { '@id': ORG_ID },
+  areaServed: [
+    { '@type': 'City', name: 'Puducherry' },
+    { '@type': 'State', name: 'Tamil Nadu' },
+    { '@type': 'Country', name: 'India' },
+  ],
 });

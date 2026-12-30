@@ -3,9 +3,33 @@ import Band from '../components/Band.jsx';
 import { Card, Panel } from '../components/Card.jsx';
 import Chip from '../components/Chip.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Notice from '../components/Notice.jsx';
 import Seo from '../components/Seo.jsx';
-import { breadcrumb, softwareApp } from '../lib/jsonld.js';
+import { breadcrumb, faqPage, softwareApp } from '../lib/jsonld.js';
+
+const FAQ = [
+  {
+    q: "What is Velai Vaaippu?",
+    a: "Velai Vaaippu (வேலை வாய்ப்பு, Tamil for job opportunity) is a jobs and campus placement platform from Afra Ventures. It serves job seekers, employers and college placement cells in Tamil Nadu and Puducherry, and is live at velaivaaipu.in.",
+  },
+  {
+    q: "Is Velai Vaaippu free for job seekers?",
+    a: "Yes. The skill assessment, resume builder and job matching are free for job seekers and students.",
+  },
+  {
+    q: "What does it cost employers?",
+    a: "Employers can keep two active job posts free. Hiring at a higher volume needs a paid plan.",
+  },
+  {
+    q: "How does it help a college placement cell?",
+    a: "It keeps one record for every eligible student from registration to joining. The cell can assess a whole batch, invite companies, run drives and produce the annual placement figure from the same records.",
+  },
+  {
+    q: "Who can see a candidate's assessment results?",
+    a: "The results belong to the candidate. An employer sees them only when the candidate applies for a job or joins a drive.",
+  },
+];
 
 export default function VelaiVaaippu() {
   return (
@@ -22,6 +46,7 @@ export default function VelaiVaaippu() {
               "Job and campus placement platform serving job seekers, employer companies and college placement cells. Free skill assessment, resume builder and job matching for candidates; placement tracking and drive management for colleges; assessed shortlists for employers.",
             releaseNotes: "Live — open for job seekers, companies and colleges.",
           }),
+          faqPage(FAQ),
         ]}
       />
       <section className="hero">
@@ -31,7 +56,10 @@ export default function VelaiVaaippu() {
               Product 03 ·{" "}
               <Chip stage="live" style={{ marginLeft: '.2rem' }}>Live</Chip>
             </p>
-            <h1>Velai Vaaippu</h1>
+            <h1>
+              Velai Vaaippu{' '}
+              <span className="h1-kind">Recruitment and college placement software</span>
+            </h1>
             <p className="lede tamil" style={{ fontSize: '1.15rem', color: 'var(--ink-3)', marginTop: '-.35rem' }}>
               வேலை வாய்ப்பு
             </p>
@@ -45,7 +73,7 @@ export default function VelaiVaaippu() {
                 Open velaivaaipu.in
               </a>
               {" "}
-              <Link className="btn btn-ghost" to="/contact?topic=colleges">For colleges</Link>
+              <Link className="btn btn-ghost" to="/contact/?topic=colleges">For colleges</Link>
             </div>
           </div>
           <Panel head={["Status", "Live"]}>
@@ -329,7 +357,7 @@ export default function VelaiVaaippu() {
           </div>
         </div>
         <div className="btn-row">
-          <Link className="btn btn-primary" to="/contact?topic=colleges">
+          <Link className="btn btn-primary" to="/contact/?topic=colleges">
             Talk to us about your placement cell
           </Link>
         </div>
@@ -476,13 +504,20 @@ export default function VelaiVaaippu() {
           </div>
         </div>
       </Band>
+      <Band wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Questions</p>
+          <h2>About Velai Vaaippu.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
+      </Band>
       <CtaBand
         title="Hiring, or placing students?"
         text="The platform is open today. Colleges get a walkthrough on campus."
       >
         <a className="btn btn-primary" href="https://velaivaaipu.in" rel="noopener">Open the platform</a>
         {" "}
-        <Link className="btn btn-ghost" to="/college-placement-software">
+        <Link className="btn btn-ghost" to="/college-placement-software/">
           What placement cells need
         </Link>
       </CtaBand>

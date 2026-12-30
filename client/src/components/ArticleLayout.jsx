@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import Band from './Band.jsx';
 import Seo from './Seo.jsx';
-import { article, breadcrumb } from '../lib/jsonld.js';
+import { article, breadcrumb, faqPage } from '../lib/jsonld.js';
 
 // "2026-09-17" → "17 September 2026" (fixed locale and time zone, so the
 // pre-rendered HTML and the browser always agree).
@@ -27,6 +27,8 @@ export default function ArticleLayout({
   datePublished,
   dateModified = datePublished,
   lede,
+  image, // optional: the article's main photo (imported asset), for the JSON-LD
+  faq, // optional: the items shown by <Faq> in the body, for the FAQPage JSON-LD
   actions,
   children,
 }) {
@@ -39,13 +41,14 @@ export default function ArticleLayout({
         type="article"
         jsonLd={[
           breadcrumb(['Insights', 'insights.html'], [crumb, file]),
-          article({ headline, description: summary, file, datePublished, dateModified }),
+          article({ headline, description: summary, file, datePublished, dateModified, image }),
+          ...(faq ? [faqPage(faq)] : []),
         ]}
       />
       <Band>
         <div className="stack" style={{ maxWidth: '68ch' }}>
           <p className="eyebrow">
-            <Link to="/insights" style={{ color: 'inherit', textDecoration: 'none' }}>
+            <Link to="/insights/" style={{ color: 'inherit', textDecoration: 'none' }}>
               Insights
             </Link>{' '}
             · {topic} · {longDate(datePublished)}

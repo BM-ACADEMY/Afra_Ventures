@@ -15,9 +15,9 @@ export default function WhatsAppAppVsApi() {
       lede="Most small businesses start on the free WhatsApp Business app, and many should stay there. The useful question is not which one is better, but at what point the app stops keeping up with your enquiries."
       actions={
         <>
-          <Link className="btn btn-primary" to="/nera">See Getnera</Link>
+          <Link className="btn btn-primary" to="/nera/">See Getnera</Link>
           {" "}
-          <Link className="btn btn-ghost" to="/insights">More notes</Link>
+          <Link className="btn btn-ghost" to="/insights/">More notes</Link>
         </>
       }
     >
@@ -176,11 +176,11 @@ export default function WhatsAppAppVsApi() {
       <h2>Where Getnera fits</h2>
       <p>
         We are building{" "}
-        <Link to="/nera">Getnera</Link>
+        <Link to="/nera/">Getnera</Link>
         {" "}on the official WhatsApp Business Cloud API to do the two jobs the app cannot:
         answer every enquiry in seconds, and keep following up with people who went quiet. It
         is in development, not on general sale yet. If the signs above sound familiar,{" "}
-        <Link to="/contact?topic=nera">tell us about your enquiries</Link>
+        <Link to="/contact/?topic=nera">tell us about your enquiries</Link>
         {" "}and we will tell you honestly whether you need it.
       </p>
     </ArticleLayout>
