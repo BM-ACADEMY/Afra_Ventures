@@ -111,6 +111,11 @@ export const SEO = {
     description:
       "Discover the significance of the Ambedkar Sudar Award in Puducherry, recognizing outstanding contributions. Learn about recipients and its impact on AI education and employment.",
   },
+  'new-year-wishes-for-business-owners-2027.html': {
+    title: "New Year Wishes for Business Owners 2027 & Growth Tips",
+    description:
+      "Discover essential new year wishes for business owners 2027 and actionable tips to foster growth and success for your Pondicherry enterprise in the coming year.",
+  },
   '404.html': {
     title: 'Page not found | Afra Ventures',
     description: 'That page does not exist on afraventures.in.',
@@ -126,4 +131,4 @@ export const SEO_NOINDEX = ['404.html', 'launch.html'];
 
 // Live pages whose title and description were supplied and must not be reworded, so
 // the length and brand rules skip them.
-export const SEO_AS_GIVEN = ['ambedkar-sudar-award.html'];
+export const SEO_AS_GIVEN = ['ambedkar-sudar-award.html', 'new-year-wishes-for-business-owners-2027.html'];

@@ -24,6 +24,22 @@ export default function Insights() {
           </p>
         </div>
         <div style={{ borderTop: '1px solid var(--rule)' }}>
+          <Link className="post-link" to="/new-year-wishes-for-business-owners-2027">
+            <div className="stack-sm">
+              <span className="idx">30 Dec 2026</span>
+              {" "}
+              <Chip stage="dev">Business</Chip>
+            </div>
+            <div className="stack-sm">
+              <h3>New Year Wishes for Business Owners 2027 &amp; Growth Tips</h3>
+              <p className="small muted">
+                Discover essential new year wishes for business owners 2027 and actionable
+                tips to foster growth and success for your Pondicherry enterprise in the
+                coming year.
+              </p>
+            </div>
+          </Link>
+          {" "}
           <Link className="post-link" to="/ambedkar-sudar-award">
             <div className="stack-sm">
               <span className="idx">22 Dec 2026</span>
