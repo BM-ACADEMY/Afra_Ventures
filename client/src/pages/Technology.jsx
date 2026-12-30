@@ -2,8 +2,32 @@ import { Link } from 'react-router';
 import Band from '../components/Band.jsx';
 import { Card, Panel } from '../components/Card.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Seo from '../components/Seo.jsx';
-import { breadcrumb } from '../lib/jsonld.js';
+import { breadcrumb, faqPage, service } from '../lib/jsonld.js';
+
+const FAQ = [
+  {
+    q: "Does Afra Ventures build custom software in Puducherry?",
+    a: "Yes. We design, build and maintain custom software for businesses and institutions from our office in Puducherry (Pondicherry), alongside our own products. We are a better fit for operational software than for a brochure website.",
+  },
+  {
+    q: "Which technologies do you use?",
+    a: "React for the interface, Node and Express for services, and PostgreSQL or MongoDB for data, chosen per product. Messaging runs on the WhatsApp Business Cloud API and payments on Razorpay.",
+  },
+  {
+    q: "Where is our data hosted, and can we take it with us?",
+    a: "Customer records for our products sit on servers in the India region. You can ask for an export at any point, in a format you can open, and we delete your data on request when you leave.",
+  },
+  {
+    q: "Who maintains the software after launch?",
+    a: "The same team that built it. Design, engineering and support sit in one office, and nothing is subcontracted.",
+  },
+  {
+    q: "How does a custom project start?",
+    a: "You tell us what goes wrong today. We reply within one working day, talk it through on the phone or in person, then send a scope, a price and a timeline in writing, or tell you it is not work we should take.",
+  },
+];
 
 export default function Technology() {
   return (
@@ -12,6 +36,14 @@ export default function Technology() {
         file="technology.html"
         jsonLd={[
           breadcrumb(["Technology", "technology.html"]),
+          service({
+            name: 'Custom software development',
+            serviceType: 'Custom software development',
+            file: 'technology.html',
+            description:
+              'Custom business software designed, built and maintained by one team in Puducherry, using React, Node, PostgreSQL and MongoDB.',
+          }),
+          faqPage(FAQ),
         ]}
       />
       <Band wrap="stack-lg">
@@ -231,6 +263,13 @@ export default function Technology() {
             a product it will appear on the products page with a stage label like everything else.
           </p>
         </div>
+      </Band>
+      <Band alt wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Custom software</p>
+          <h2>Before you describe your project.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
       </Band>
       <CtaBand
         title="Want something built this way?"

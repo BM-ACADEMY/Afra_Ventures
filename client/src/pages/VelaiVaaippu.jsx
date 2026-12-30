@@ -3,9 +3,33 @@ import Band from '../components/Band.jsx';
 import { Card, Panel } from '../components/Card.jsx';
 import Chip from '../components/Chip.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Notice from '../components/Notice.jsx';
 import Seo from '../components/Seo.jsx';
-import { breadcrumb, softwareApp } from '../lib/jsonld.js';
+import { breadcrumb, faqPage, softwareApp } from '../lib/jsonld.js';
+
+const FAQ = [
+  {
+    q: "What is Velai Vaaippu?",
+    a: "Velai Vaaippu (வேலை வாய்ப்பு, Tamil for job opportunity) is a jobs and campus placement platform from Afra Ventures. It serves job seekers, employers and college placement cells in Tamil Nadu and Puducherry, and is live at velaivaaipu.in.",
+  },
+  {
+    q: "Is Velai Vaaippu free for job seekers?",
+    a: "Yes. The skill assessment, resume builder and job matching are free for job seekers and students.",
+  },
+  {
+    q: "What does it cost employers?",
+    a: "Employers can keep two active job posts free. Hiring at a higher volume needs a paid plan.",
+  },
+  {
+    q: "How does it help a college placement cell?",
+    a: "It keeps one record for every eligible student from registration to joining. The cell can assess a whole batch, invite companies, run drives and produce the annual placement figure from the same records.",
+  },
+  {
+    q: "Who can see a candidate's assessment results?",
+    a: "The results belong to the candidate. An employer sees them only when the candidate applies for a job or joins a drive.",
+  },
+];
 
 export default function VelaiVaaippu() {
   return (
@@ -22,6 +46,7 @@ export default function VelaiVaaippu() {
               "Job and campus placement platform serving job seekers, employer companies and college placement cells. Free skill assessment, resume builder and job matching for candidates; placement tracking and drive management for colleges; assessed shortlists for employers.",
             releaseNotes: "Live — open for job seekers, companies and colleges.",
           }),
+          faqPage(FAQ),
         ]}
       />
       <section className="hero">
@@ -478,6 +503,13 @@ export default function VelaiVaaippu() {
             </p>
           </div>
         </div>
+      </Band>
+      <Band wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Questions</p>
+          <h2>About Velai Vaaippu.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
       </Band>
       <CtaBand
         title="Hiring, or placing students?"

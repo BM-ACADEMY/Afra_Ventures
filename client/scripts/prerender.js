@@ -30,7 +30,7 @@ const vite = await createServer({
   logLevel: 'warn',
 });
 const app = await vite.ssrLoadModule('/src/entry-server.jsx');
-const { render, BUILD_PAGES, PAGES, SITE } = app;
+const { render, BUILD_PAGES, PAGES, SEO, SITE } = app;
 
 // Imported images render as their source path (/src/assets/flowlines.webp) when
 // loaded this way; swap each for the hashed file `vite build` wrote (/assets/…).
@@ -50,7 +50,7 @@ try {
     if (date) modified.set(page.path, date);
     // Function replacements, so "$" in page content is never treated as a pattern.
     let out = template
-      .replace('<!--app-head-->', () => head)
+      .replace('<!--app-head-->', () => builtUrls(head))
       .replace('<!--app-html-->', () => builtUrls(html));
     // Bare pages (e.g. /launch) bring their own styles: ship the site stylesheet
     // switched off, so it never shows through; the page turns it back on on exit.
@@ -82,6 +82,37 @@ fs.writeFileSync(
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.join('\n')}
 </urlset>
+`,
+);
+
+// llms.txt: a plain-text map of the site for AI tools that read one. Built from the
+// page registry and src/config/seo.js, so it always says what the pages say.
+// Google Search ignores this file; it does not affect ranking there.
+const LEGAL = ['privacy.html', 'data-deletion.html', 'terms.html'];
+const live = PAGES.filter(p => !p.draft && !p.noindex);
+const line = p =>
+  `- [${SEO[p.file].title.replace(/ \| Afra Ventures$/, '')}](${SITE.url}${publicPath(p.path)}): ${SEO[p.file].description}`;
+fs.writeFileSync(
+  path.join(dist, 'llms.txt'),
+  `# ${SITE.name}
+
+> ${SITE.description}
+
+- Legal name: ${SITE.legalName} (CIN ${SITE.cin})
+- Address: ${SITE.address.street}, ${SITE.address.locality} (Pondicherry) ${SITE.address.postalCode}, India
+- Contact: ${SITE.email}, ${SITE.phoneDisplay}
+
+## Pages
+
+${live.filter(p => !modified.has(p.path) && !LEGAL.includes(p.file)).map(line).join('\n')}
+
+## Articles
+
+${live.filter(p => modified.has(p.path)).map(line).join('\n')}
+
+## Optional
+
+${live.filter(p => LEGAL.includes(p.file)).map(line).join('\n')}
 `,
 );
 

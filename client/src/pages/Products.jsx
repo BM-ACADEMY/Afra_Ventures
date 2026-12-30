@@ -3,9 +3,10 @@ import Band from '../components/Band.jsx';
 import { Card } from '../components/Card.jsx';
 import Chip from '../components/Chip.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Seo from '../components/Seo.jsx';
 import StageFilter from '../components/StageFilter.jsx';
-import { breadcrumb } from '../lib/jsonld.js';
+import { breadcrumb, faqPage, itemList } from '../lib/jsonld.js';
 
 // Product rows, filtered by stage in <StageFilter>.
 const PRODUCTS = [
@@ -35,6 +36,25 @@ const PRODUCTS = [
   },
 ];
 
+const FAQ = [
+  {
+    q: "What software products does Afra Ventures make?",
+    a: "Afra Ventures makes three products: GymDesk, gym management software for members, attendance, payments and renewals; Getnera, WhatsApp automation that answers enquiries and follows up; and Velai Vaaippu, a jobs and campus placement platform for job seekers, employers and colleges.",
+  },
+  {
+    q: "Which product should a gym use?",
+    a: "GymDesk. It keeps members, plans, attendance, payments and enquiries in one place, and sends renewal reminders and enquiry follow-ups automatically. It works for a single gym or for several branches under one owner.",
+  },
+  {
+    q: "Which product should a college placement cell use?",
+    a: "Velai Vaaippu. It tracks every eligible student through the academic year, lets the cell invite companies and run drives, and produces placement numbers from the records themselves.",
+  },
+  {
+    q: "What if none of these products fits my business?",
+    a: "We also build custom software for businesses and institutions, and maintain it after launch. Tell us what goes wrong today and we will say whether we are the right people to fix it.",
+  },
+];
+
 export default function Products() {
   return (
     <>
@@ -42,6 +62,8 @@ export default function Products() {
         file="products.html"
         jsonLd={[
           breadcrumb(["Products", "products.html"]),
+          itemList('Afra Ventures software products', PRODUCTS.map(p => [p.name, `${p.to.replaceAll('/', '')}.html`])),
+          faqPage(FAQ),
         ]}
       />
       <Band wrap="stack-lg">
@@ -133,6 +155,13 @@ export default function Products() {
             </p>
           </Card>
         </div>
+      </Band>
+      <Band wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Common questions</p>
+          <h2>Choosing between them.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
       </Band>
       <CtaBand
         title="Need something none of these does?"

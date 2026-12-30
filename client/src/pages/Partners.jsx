@@ -2,9 +2,29 @@ import { Link } from 'react-router';
 import Band from '../components/Band.jsx';
 import { Card } from '../components/Card.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Faq from '../components/Faq.jsx';
 import Notice from '../components/Notice.jsx';
 import Seo from '../components/Seo.jsx';
-import { breadcrumb } from '../lib/jsonld.js';
+import { breadcrumb, faqPage } from '../lib/jsonld.js';
+
+const FAQ = [
+  {
+    q: "How does a college start working with Afra Ventures?",
+    a: "Most colleges start with a walkthrough on campus, followed by a memorandum of understanding that covers the Velai Vaaippu platform and the training programme together.",
+  },
+  {
+    q: "Do you guarantee placements?",
+    a: "No. No company can guarantee placements. We commit to the platform, the training hours, the number of drives and honest reporting of the results.",
+  },
+  {
+    q: "How do employers pay for hiring support?",
+    a: "The platform has a free tier, then a monthly plan by volume. For managed hiring, the fee is a share of one month's salary for entry roles or a share of the annual package for senior ones, confirmed in a written work order before sourcing begins.",
+  },
+  {
+    q: "Can government bodies and institutions contract with you?",
+    a: "Yes. Afra Ventures is a private limited company registered in Puducherry, so it can hold contracts and take part in procurement in its own name.",
+  },
+];
 
 export default function Partners() {
   return (
@@ -13,6 +33,7 @@ export default function Partners() {
         file="partners.html"
         jsonLd={[
           breadcrumb(["Partners", "partners.html"]),
+          faqPage(FAQ),
         ]}
       />
       <Band wrap="stack-lg">
@@ -178,6 +199,13 @@ export default function Partners() {
           Rates are set per requirement and confirmed in a written work order before any sourcing
           begins.
         </p>
+      </Band>
+      <Band alt wrap="stack-lg">
+        <div className="stack">
+          <p className="eyebrow">Questions</p>
+          <h2>What partners ask first.</h2>
+        </div>
+        <Faq className="faq narrow" items={FAQ} />
       </Band>
       <CtaBand
         title="Not sure which of these you are?"
