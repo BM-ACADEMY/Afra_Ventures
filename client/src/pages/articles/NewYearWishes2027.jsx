@@ -1,6 +1,9 @@
 import { Link } from 'react-router';
 import ArticleLayout from '../../components/ArticleLayout.jsx';
 import Faq from '../../components/Faq.jsx';
+import sessionPhoto from '../../assets/insights/new-year-2027-college-session.webp';
+import teamPhoto from '../../assets/insights/new-year-2027-team-at-work.webp';
+import developerPhoto from '../../assets/insights/new-year-2027-developer-at-work.webp';
 
 const WHATSAPP = 'https://wa.me/918056889971';
 
@@ -45,6 +48,15 @@ export default function NewYearWishes2027() {
         </>
       }
     >
+      <figure style={{ margin: 0 }}>
+        <img
+          src={sessionPhoto}
+          alt="Speaker greeting students at a college session in a hall with festive decorations"
+          width="1200"
+          height="675"
+          style={{ display: 'block', height: 'auto' }}
+        />
+      </figure>
       <p>
         The dawn of a new year brings a renewed sense of purpose and a fresh slate for
         ambitious entrepreneurs. For business owners in Pondicherry, embracing this
@@ -83,6 +95,16 @@ export default function NewYearWishes2027() {
         <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Send Your Wishes</a>
       </p>
       <h2>Key Business Tips for 2027</h2>
+      <figure style={{ margin: 0 }}>
+        <img
+          src={teamPhoto}
+          alt="Team working together on laptops around a shared office table"
+          width="1200"
+          height="900"
+          style={{ display: 'block', height: 'auto' }}
+          loading="lazy"
+        />
+      </figure>
       <p>
         Beyond well wishes, practical strategies are crucial for a thriving business.
         Implementing smart business tips for 2027 can significantly impact your bottom line
@@ -143,6 +165,16 @@ export default function NewYearWishes2027() {
         <a className="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Discover Growth Strategies</a>
       </p>
       <h2>5 Ways to Run a Small Business Better in 2027</h2>
+      <figure style={{ margin: 0 }}>
+        <img
+          src={developerPhoto}
+          alt="Developer working on business software at a desktop computer"
+          width="1200"
+          height="900"
+          style={{ display: 'block', height: 'auto' }}
+          loading="lazy"
+        />
+      </figure>
       <p>
         Improving operational efficiency and strategic planning are crucial for small
         business success. Implementing these five key strategies can help you run your
